@@ -29,14 +29,19 @@ export function blockReason(block, plan) {
       bestHour.minuteOfDay,
     )} (focus ${Math.round(bestHour.focus)}).`;
   }
-  if (rank === 1 && peers.length > 1) {
+  if (peers.length === 1) {
+    return `${when} is the only free stretch ${day} leaves you (focus ${block.focus}/100; the day peaks at ${Math.round(
+      bestHour.focus,
+    )}).`;
+  }
+  if (rank === 1) {
     return `${when} is the best free hour of ${day} (focus ${block.focus}/100, against a day that peaks at ${Math.round(
       bestHour.focus,
     )}).`;
   }
   if (block.focus < 45) {
-    return `${when} is a tired hour (focus ${block.focus}/100) — it carries ${
-      task ? task.title : 'this task'
+    return `${when} is a tired hour (focus ${block.focus}/100) — it is booked for ${
+      task ? task.subject : 'this subject'
     } because the sharper hours went to what is due sooner or counts more.`;
   }
   return `${when} is the ${ordinal(rank)} best of the day's ${peers.length} sittings (focus ${block.focus}/100); the sharper hours went to what is due sooner or counts more.`;
