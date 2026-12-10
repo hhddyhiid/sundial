@@ -1,0 +1,7 @@
+node_modules/
+*.log
+shot-*.png
+dial-crop.png
+tools_check.py
+smoke.mjs
+dbg*.mjs

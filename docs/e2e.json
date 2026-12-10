@@ -1,0 +1,111 @@
+{
+  "checks": [
+    {
+      "name": "today renders a heading",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "today shows sittings",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "dial is an svg with a label",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "readiness is a percentage",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "the dial has a 24-row text table",
+      "ok": true,
+      "detail": "rows=24"
+    },
+    {
+      "name": "the week heatmap has 168 cells",
+      "ok": true,
+      "detail": "cells=168"
+    },
+    {
+      "name": "each task lists what it gets",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "a missed sitting produces a banner with a percentage",
+      "ok": true,
+      "detail": "Marked \"Biology test \u2014 cell division\" as missed. Readiness for the week went from 85% to 63% \u2014 the Biology still needs those minutes, and the week has less room for them now.\n\nUndo"
+    },
+    {
+      "name": "the banner offers an undo",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "undo removes the banner",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "undo restores the plan",
+      "ok": true,
+      "detail": "12 -> 12"
+    },
+    {
+      "name": "how-it-works mentions 'two-process'",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "how-it-works mentions 'forgetting curve'",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "how-it-works mentions 'What this is not'",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "how-it-works mentions 'Privacy'",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "how-it-works mentions 'AI'",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "larger text changes the root font size",
+      "ok": true,
+      "detail": "18.56px vs 16px"
+    },
+    {
+      "name": "the first Tab reaches the skip link",
+      "ok": true,
+      "detail": "skip"
+    },
+    {
+      "name": "no horizontal scroll at 390 px",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no request leaves the page",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "passed": 21,
+  "total": 21
+}

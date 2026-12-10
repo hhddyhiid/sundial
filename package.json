@@ -1,0 +1,12 @@
+{
+  "name": "sundial",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Plan study around your body clock: a two-process sleep model plus a forgetting curve, in one static page.",
+  "scripts": {
+    "serve": "python3 -m http.server 8080",
+    "test": "node --test tests/*.test.js",
+    "e2e": "python3 tools/e2e.py"
+  }
+}
