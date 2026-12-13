@@ -14,7 +14,6 @@ the page loads, no dependencies, no build step.
 | | |
 |---|---|
 | Live demo | <https://check.amerb.com/sundial/> |
-| Mirror (GitHub Pages) | <https://hhddyhiid.github.io/sundial/> |
 | Demo video, 1:50 | <https://youtu.be/SaHCywDpxmg> |
 
 Screenshots of every screen, including the phone layout, are in
