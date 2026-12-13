@@ -9,9 +9,31 @@ you can really use, and tells you the cost when a week does not fit.
 It runs entirely in the browser: no account, no server, no network request after
 the page loads, no dependencies, no build step.
 
+## Try it
+
+| | |
+|---|---|
+| Live demo | <https://check.amerb.com/sundial/> |
+| Mirror (GitHub Pages) | <https://hhddyhiid.github.io/sundial/> |
+| Demo video, 1:50 | <https://youtu.be/SaHCywDpxmg> |
+
+Screenshots of every screen, including the phone layout, are in
+[`docs/screenshots/`](docs/screenshots/).
+
+| Today | Week |
+|---|---|
+| ![](docs/screenshots/01-today.png) | ![](docs/screenshots/02-week.png) |
+
+| Plan | How it works |
+|---|---|
+| ![](docs/screenshots/04-plan.png) | ![](docs/screenshots/06-how-model.png) |
+
+Built for **Ryze Hacks 2026** (Student Wellbeing and Productivity, Junior division).
+
 ```
 python3 -m http.server 8080     # then open http://localhost:8080/
 node --test tests/*.test.js     # 39 tests: engine, invariants, source promises
+python3 tools/e2e.py            # 21 browser checks (needs Playwright; development only)
 ```
 
 ## The problem
